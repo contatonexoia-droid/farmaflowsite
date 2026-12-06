@@ -16,10 +16,10 @@ export const Header: React.FC = () => {
 
   const navLinks = [
     { label: 'A Solução', href: '#solucao' },
+    { label: 'Central & Redes', href: '#central-e-redes' },
     { label: 'Recursos', href: '#recursos' },
     { label: 'Como Funciona', href: '#como-funciona' },
     { label: 'Módulo de Receitas', href: '#modulo-receitas' },
-    { label: 'Comparativo', href: '#comparativo' },
     { label: 'Dúvidas', href: '#faq' },
   ];
 

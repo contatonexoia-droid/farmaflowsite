@@ -41,12 +41,13 @@ export const Footer: React.FC = () => {
               Navegação
             </h4>
             <ul className="space-y-2 text-xs text-slate-400">
+              <li><a href="#central-e-redes" className="hover:text-cyan-400 transition-colors">Central de Chat, CSAT &amp; Redes</a></li>
               <li><a href="#solucao" className="hover:text-cyan-400 transition-colors">O Problema no Balcão</a></li>
               <li><a href="#comparativo" className="hover:text-cyan-400 transition-colors">Comparativo Rotina</a></li>
               <li><a href="#como-funciona" className="hover:text-cyan-400 transition-colors">Como Funciona</a></li>
               <li><a href="#modulo-receitas" className="hover:text-cyan-400 transition-colors">Módulo de Receitas SNGPC</a></li>
-              <li><a href="#recursos" className="hover:text-cyan-400 transition-colors">Recursos & Painel</a></li>
-              <li><a href="#planos" className="hover:text-cyan-400 transition-colors">Planos & Preços</a></li>
+              <li><a href="#recursos" className="hover:text-cyan-400 transition-colors">Recursos &amp; Painel</a></li>
+              <li><a href="#planos" className="hover:text-cyan-400 transition-colors">Planos &amp; Preços</a></li>
               <li><a href="#faq" className="hover:text-cyan-400 transition-colors">Perguntas Frequentes</a></li>
             </ul>
           </div>
@@ -54,10 +55,10 @@ export const Footer: React.FC = () => {
           {/* Col 3: Contact & Support */}
           <div className="md:col-span-4 space-y-4">
             <h4 className="text-xs font-mono uppercase font-bold text-white tracking-wider">
-              Atendimento & Implantação
+              Atendimento &amp; Implantação
             </h4>
             <p className="text-xs text-slate-400 leading-relaxed">
-              Dúvidas sobre integração com o ERP da sua drogaria, migração de produtos ou demonstração ao vivo? Fale conosco:
+              Dúvidas sobre implantação na sua farmácia ou rede (Matriz e Filiais), sincronização de catálogo ou demonstração ao vivo? Fale conosco:
             </p>
 
             <a
@@ -76,10 +77,10 @@ export const Footer: React.FC = () => {
         {/* Semantic SEO & AI Search (GEO) Authority Block for Pharmacy Niche */}
         <div className="py-8 border-b border-slate-900/80 text-[11px] text-slate-500 leading-relaxed space-y-2">
           <p className="font-mono text-slate-400 uppercase tracking-wider text-[10px]">
-            Soluções Especializadas para o Varejo Farmacêutico
+            Soluções Especializadas para Drogarias e Redes de Farmácias
           </p>
           <p>
-            O <strong className="text-slate-400">FarmaFlow</strong> é a plataforma de <strong className="text-slate-400">catálogo digital para farmácias e drogarias</strong> projetada para acelerar o <strong className="text-slate-400">atendimento e delivery no WhatsApp</strong> sem taxas de marketplace. Ideal para farmácias independentes, redes de drogarias e perfumarias que buscam <strong className="text-slate-400">validação digital de receitas controladas (SNGPC)</strong>, <strong className="text-slate-400">encarte digital interativo com ofertas relâmpago</strong>, sincronização via <strong className="text-slate-400">Agente Desktop</strong> e atendimento automatizado com <strong className="text-slate-400">Agente de Inteligência Artificial 24/7</strong>.
+            O <strong className="text-slate-400">FarmaFlow</strong> une <strong className="text-slate-400">catálogo digital para farmácias</strong>, <strong className="text-slate-400">Central de Chat Anti-Colisão no WhatsApp com IA e equipe</strong>, <strong className="text-slate-400">alertas de SLA e retomada de clientes abandonados</strong>, <strong className="text-slate-400">indicadores gerenciais com pesquisa CSAT (1 a 5) anti-spam</strong> e <strong className="text-slate-400">Portal Master para redes (Matriz e Filiais) com ranking de metas e escala inteligente</strong>. Inclui ainda <strong className="text-slate-400">notificações push promocionais gratuitas</strong>, <strong className="text-slate-400">Gestor de Entregas (delivery)</strong>, <strong className="text-slate-400">validação de receitas controladas (SNGPC)</strong>, <strong className="text-slate-400">Radar de Recompra</strong> e <strong className="text-slate-400">Gerador de Artes, Etiquetas e Stories</strong> — com 0% de comissão sobre pedidos.
           </p>
         </div>
 

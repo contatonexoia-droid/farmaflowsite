@@ -3,11 +3,11 @@ import { HelpCircle, ChevronDown, Search, MessageCircle, ArrowRight } from 'luci
 import { faqItems, getWhatsAppLink } from '../data/content';
 
 export const FaqSection: React.FC = () => {
-  const [openId, setOpenId] = useState<string | null>('faq-1');
+  const [openId, setOpenId] = useState<string | null>('faq-anticolisao');
   const [searchTerm, setSearchTerm] = useState<string>('');
   const [selectedCategory, setSelectedCategory] = useState<string>('Todos');
 
-  const categories = ['Todos', 'Receitas', 'Vendas', 'IA & Automação', 'Integração', 'Planos'];
+  const categories = ['Todos', 'Central & Redes', 'Receitas', 'Vendas', 'IA & Automação', 'Integração', 'Planos'];
 
   const filteredItems = faqItems.filter((item) => {
     const matchesSearch = item.question.toLowerCase().includes(searchTerm.toLowerCase()) || 
@@ -36,7 +36,7 @@ export const FaqSection: React.FC = () => {
           </h2>
 
           <p className="text-slate-300 text-sm sm:text-base leading-relaxed">
-            Tudo o que você precisa saber sobre o catálogo digital, validação de receitas controladas, Agente de IA e ativação na sua drogaria.
+            Tudo o que você precisa saber sobre o catálogo digital, Central de Chat Anti-Colisão, pesquisa CSAT, gestão de redes e validação de receitas.
           </p>
         </div>
 
@@ -46,7 +46,7 @@ export const FaqSection: React.FC = () => {
             <Search className="w-4 h-4 text-slate-500 absolute left-4 top-1/2 -translate-y-1/2" />
             <input
               type="text"
-              placeholder="Buscar dúvida (Ex: receitas, comissão, WhatsApp, Agente de IA)..."
+              placeholder="Buscar dúvida (Ex: CSAT, matriz e filiais, trava de chat, receitas, comissão)..."
               value={searchTerm}
               onChange={(e) => setSearchTerm(e.target.value)}
               className="w-full pl-11 pr-4 py-3.5 rounded-2xl bg-slate-900/80 border border-slate-800 focus:border-cyan-500/60 focus:outline-none text-xs sm:text-sm text-slate-200 placeholder:text-slate-500 transition-colors"

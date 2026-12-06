@@ -254,6 +254,24 @@ export const testimonials: Testimonial[] = [
 
 export const faqItems: FaqItem[] = [
   {
+    id: 'faq-anticolisao',
+    category: 'Central & Redes',
+    question: 'Como o FarmaFlow evita que dois balconistas atendam o mesmo cliente ao mesmo tempo no WhatsApp?',
+    answer: 'A Central de Chat conta com Trava Visual Anti-Colisão em tempo real. Assim que um atendente assume a conversa, o nome real dele aparece claramente na lista de conversas, no cabeçalho e no rodapé da tela para o restante da equipe. Se outro balconista precisar intervir, pode transferir ou puxar o atendimento com aviso claro, mantendo o histórico de pedidos do cliente visível ao lado da conversa.'
+  },
+  {
+    id: 'faq-csat-antispam',
+    category: 'Central & Redes',
+    question: 'Como a pesquisa de satisfação (CSAT 1 a 5) evita mandar spam para clientes que compram toda semana?',
+    answer: 'Ao finalizar um atendimento, o FarmaFlow dispara a avaliação de 1 a 5 com o nome do balconista respeitando uma proteção anti-spam configurável por loja (por exemplo, enviar apenas uma vez a cada 15 ou 30 dias para o mesmo cliente). Além disso, quando o cliente responde a nota, o sistema registra o resultado de forma silenciosa sem reabrir a conversa nem acionar a IA — e notas baixas (1 ou 2) geram alerta imediato ao gestor com botão "Abrir conversa" para auditoria em 1 clique.'
+  },
+  {
+    id: 'faq-redes-multiloja',
+    category: 'Central & Redes',
+    question: 'Como o FarmaFlow funciona para redes de farmácias com Matriz e várias filiais?',
+    answer: 'Pelo Portal Master para Redes, a Matriz acompanha todas as filiais em uma única tela consolidada, com comparativo lado a lado e Ranking de Lojas com Metas Mensais (vendas no chat, taxa de conversão, tempo de 1ª resposta humana e nota CSAT). Com filtros cruzados por Unidade, Atendente e Canal, o gestor descobre em segundos onde está o gargalo e ainda recebe sugestões de Escala Inteligente por horário de pico.'
+  },
+  {
     id: 'faq-1',
     category: 'Receitas',
     question: 'Como funciona o Módulo de Receitas para Medicamentos Controlados (SNGPC)?',

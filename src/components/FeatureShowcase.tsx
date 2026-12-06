@@ -1,128 +1,156 @@
-import React, { useState } from 'react';
-import { 
-  Flame, 
-  Filter, 
-  Laptop, 
-  Tag, 
-  Layers, 
-  Zap, 
-  Sparkles, 
-  ShieldCheck, 
-  BarChart3, 
-  Headphones, 
-  CheckCircle2, 
+import React from 'react';
+import {
+  Flame,
+  Laptop,
+  Tag,
+  Zap,
+  ShieldCheck,
+  BarChart3,
+  CheckCircle2,
   ArrowRight,
-  Bot
+  Bot,
+  Bell,
+  Truck,
+  Repeat,
+  Palette
 } from 'lucide-react';
 import { getWhatsAppLink } from '../data/content';
 
 export const FeatureShowcase: React.FC = () => {
-  const [activeCategory, setActiveCategory] = useState<number>(0);
-
   const features = [
     {
       id: 'inteligencia-vendas',
-      title: 'Painel de Inteligência de Vendas',
+      title: 'Painel de Inteligência de Vendas & Chat',
       category: 'Gestão & Decisão',
       icon: BarChart3,
       iconColor: 'text-emerald-400',
       bgGlow: 'bg-emerald-500/10',
       borderColor: 'border-emerald-500/40',
-      desc: 'Saiba com precisão quais produtos mais vendem, os horários de maior movimento no WhatsApp e identifique seus clientes VIPs com curva ABC para ações de fidelização.',
+      desc: 'Saiba exatamente quais produtos mais vendem, o faturamento gerado no chat, a nota CSAT da equipe, os horários de pico no WhatsApp e seus clientes VIPs com curva ABC.',
       bullets: [
-        'Ranking dos mais vendidos com barras de volume',
-        'Visão de clientes frequentes e ticket médio',
-        'Filtros por Hoje, Últimos 7 dias e Mês'
+        'Ranking dos mais vendidos e faturamento do chat',
+        'Pesquisa CSAT (1 a 5) e motivos de encerramento',
+        'Visão consolidada de Matriz e Filiais com metas'
       ]
     },
     {
       id: 'agente-ia',
-      title: 'Agente de IA & Chat 24/7',
+      title: 'Agente de IA & Central 24/7',
       category: 'Exclusivo Premium',
       icon: Bot,
       iconColor: 'text-purple-400',
       bgGlow: 'bg-purple-500/10',
       borderColor: 'border-purple-500/40',
-      desc: 'Atendimento com Inteligência Artificial para tirar dúvidas sobre posologia, indicar itens complementares (cross-sell) e montar orçamentos instantâneos no WhatsApp e no catálogo.',
+      desc: 'Atendimento com Inteligência Artificial integrado à equipe humana no balcão. Sugere itens complementares, monta orçamentos instantâneos e transfere com trava anti-colisão.',
       bullets: [
-        'Respostas instantâneas 24h por dia',
-        'Sugestões inteligentes de produtos associados',
-        'Transbordo para atendente humano em 1 clique'
+        'Respostas instantâneas 24 horas por dia',
+        'Sugestões inteligentes de venda cruzada',
+        'Transbordo organizado para o balconista em 1 clique'
       ]
     },
     {
       id: 'receitas-sngpc',
-      title: 'Módulo de Receitas Controladas',
+      title: 'Validação de Receitas Controladas',
       category: 'Conformidade SNGPC',
       icon: ShieldCheck,
       iconColor: 'text-cyan-400',
       bgGlow: 'bg-cyan-500/10',
       borderColor: 'border-cyan-500/40',
-      desc: 'Validação obrigatória de receitas para medicamentos tarja preta e vermelha. O cliente anexa PDF/foto e o farmacêutico aprova diretamente no painel com total segurança jurídica.',
+      desc: 'Validação obrigatória de prescrições para medicamentos tarja preta, tarja vermelha sob retenção e antimicrobianos. O cliente anexa a foto ou PDF e o farmacêutico aprova em segundos.',
       bullets: [
-        'Upload obrigatório no checkout',
-        'Badges de status (Aprovado/Pendente/Reprovado)',
-        'Notificação instantânea no WhatsApp do balcão'
+        'Envio obrigatório da receita direto no carrinho',
+        'Status visuais (Aprovada, Pendente ou Reprovada)',
+        'Histórico organizado vinculado ao pedido do WhatsApp'
+      ]
+    },
+    {
+      id: 'push-gratuito',
+      title: 'Notificações Push Promocionais Gratuitas',
+      category: 'Fidelização',
+      icon: Bell,
+      iconColor: 'text-emerald-400',
+      bgGlow: 'bg-emerald-500/10',
+      borderColor: 'border-emerald-500/35',
+      desc: 'Avise clientes que têm o aplicativo da sua farmácia instalado sobre ofertas do dia, chegada de produtos e campanhas sazonais com custo zero por envio — sem depender de disparo pago.',
+      bullets: [
+        'Envios ilimitados e gratuitos direto na tela do celular',
+        'Aumenta a recorrência sem gastar com anúncios',
+        'Leva o cliente direto para a oferta dentro do catálogo'
+      ]
+    },
+    {
+      id: 'gestor-entregas',
+      title: 'Gestor de Entregas (Delivery)',
+      category: 'Operação Delivery',
+      icon: Truck,
+      iconColor: 'text-cyan-400',
+      bgGlow: 'bg-cyan-500/10',
+      borderColor: 'border-cyan-500/35',
+      desc: 'Controle toda a operação de delivery da drogaria do balcão até a porta do cliente. Organize rotas, despache entregas com clareza e informe o cliente a cada etapa do trajeto.',
+      bullets: [
+        'Fila organizada de entregas em separação e em rota',
+        'Acompanhamento de entregadores e tempos de delivery',
+        'Avisos automáticos de saída para entrega no WhatsApp'
+      ]
+    },
+    {
+      id: 'radar-recompra',
+      title: 'Radar de Recompra Automático',
+      category: 'Recorrência',
+      icon: Repeat,
+      iconColor: 'text-teal-400',
+      bgGlow: 'bg-teal-500/10',
+      borderColor: 'border-teal-500/35',
+      desc: 'Não deixe seu cliente de uso contínuo esquecer de renovar o tratamento ou comprar na concorrência. O Radar de Recompra avisa o momento exato de ofertar a reposição.',
+      bullets: [
+        'Identifica clientes recorrentes de uso contínuo',
+        'Histórico de compras visível ao lado da conversa',
+        'Mensagem pronta para reativar a venda em 1 clique'
+      ]
+    },
+    {
+      id: 'gerador-artes',
+      title: 'Gerador de Artes, Etiquetas & Stories',
+      category: 'Marketing no Balcão',
+      icon: Palette,
+      iconColor: 'text-pink-400',
+      bgGlow: 'bg-pink-500/10',
+      borderColor: 'border-pink-500/35',
+      desc: 'Crie materiais promocionais profissionais em segundos usando os produtos e preços já cadastrados no seu catálogo — sem precisar de designer ou ferramentas complicadas.',
+      bullets: [
+        'Stories prontos para Instagram e Status do WhatsApp',
+        'Etiquetas promocionais e cartazes de gôndola',
+        'Artes padronizadas com a logo e as cores da farmácia'
       ]
     },
     {
       id: 'ofertas',
-      title: 'Ofertas Relâmpago Realtime',
+      title: 'Ofertas Relâmpago & Cupons',
       category: 'Conversão',
       icon: Flame,
       iconColor: 'text-orange-400',
       bgGlow: 'bg-orange-500/10',
       borderColor: 'border-orange-500/30',
-      desc: 'Cronômetros dinâmicos que criam senso de urgência real. Ao zerar o tempo, a tecnologia Realtime atualiza os preços instantaneamente no catálogo sem permitir compras com preços antigos.',
+      desc: 'Cronômetros regressivos que geram urgência real, combinados com cupons personalizados (Ex: PRIMEIRACOMPRA) e filtros de tabloide para multiplicar o valor do carrinho.',
       bullets: [
-        'Cálculo automático de porcentagem de desconto (-20%, -35%)',
-        'Expiração sincronizada com proteção contra fraudes',
-        'Destaque no topo do catálogo com efeito pulsar'
+        'Expiração automática ao zerar o cronômetro',
+        'Cupons com regra de valor mínimo e desconto imediato',
+        'Banners clicáveis que filtram o tabloide em 1 toque'
       ]
     },
     {
       id: 'agente-desktop',
       title: 'Agente Desktop & Zero Quedas',
-      category: 'Tecnologia',
+      category: 'Estabilidade',
       icon: Laptop,
-      iconColor: 'text-emerald-400',
-      bgGlow: 'bg-emerald-500/10',
-      borderColor: 'border-emerald-500/30',
-      desc: 'Aplicação leve que roda em segundo plano no computador da farmácia. Garante estabilidade contínua, sincronização de dados sem lentidão e evita qualquer travamento no balcão.',
-      bullets: [
-        'Consome menos de 20MB de memória RAM',
-        'Monitoramento contínuo da integridade do catálogo',
-        'Sincronização instantânea com a loja web'
-      ]
-    },
-    {
-      id: 'cupons-desconto',
-      title: 'Gerenciador de Cupons & Descontos',
-      category: 'Vendas',
-      icon: Tag,
-      iconColor: 'text-teal-400',
-      bgGlow: 'bg-teal-500/10',
-      borderColor: 'border-teal-500/30',
-      desc: 'Crie cupons personalizados (Ex: PRIMEIRACOMPRA, IMPOSTOZERO, VOLTESEMPRE) com regras de valor mínimo, limite de uso e desconto percentual ou fixo aplicados diretamente no carrinho.',
-      bullets: [
-        'Aplica desconto com recálculo em tempo real',
-        'Gera tags visuais nos produtos participantes',
-        'Estímulo ao aumento do ticket médio'
-      ]
-    },
-    {
-      id: 'filtro-campanhas',
-      title: 'Filtro Dinâmico de Tabloides',
-      category: 'Navegação',
-      icon: Filter,
       iconColor: 'text-blue-400',
       bgGlow: 'bg-blue-500/10',
       borderColor: 'border-blue-500/30',
-      desc: 'Ao clicar nos banners de campanhas promocionais (Ex: Tabloide de Inverno, Semana da Gripe), o catálogo filtra em 1 clique apenas os itens daquela promoção, acelerando a decisão de compra.',
+      desc: 'Aplicação leve que roda em segundo plano no computador da farmácia mantendo estoque, preços e promoções sempre sincronizados com o catálogo digital sem travar o balcão.',
       bullets: [
-        'Encaixe perfeito para tabloides impressos e digitais',
-        'Navegação fluida sem recarregar a página',
-        'Segmentação por departamentos farmacêuticos'
+        'Consome pouquíssima memória no caixa ou balcão',
+        'Monitoramento contínuo da integridade do catálogo',
+        'Atualização automática de preços e disponibilidade'
       ]
     }
   ];
@@ -130,25 +158,24 @@ export const FeatureShowcase: React.FC = () => {
   return (
     <section id="recursos" className="py-24 relative overflow-hidden scroll-mt-24">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        
         {/* Section Header */}
         <div className="text-center max-w-3xl mx-auto mb-16">
           <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-slate-900 border border-slate-800 text-xs font-mono text-emerald-400 mb-4">
             <Zap className="w-3.5 h-3.5" />
-            <span>ECOSSISTEMA COMPLETO PARA DROGARIAS</span>
+            <span>ECOSSISTEMA COMPLETO PARA DROGARIAS E REDES</span>
           </div>
 
           <h2 className="text-3xl sm:text-5xl font-extrabold text-white font-heading tracking-tight mb-5">
-            Recursos Projetados para a Rotina Real da Farmácia
+            Tudo o Que Sua Farmácia Precisa para Vender e Gerenciar Melhor
           </h2>
 
           <p className="text-slate-300 text-sm sm:text-base leading-relaxed">
-            Cada detalhe do FarmaFlow foi desenhado com base nos desafios diários de balconistas, farmacêuticos e donos de drogarias.
+            Do catálogo digital e entrega rápida ao marketing diário, recompra automática e gestão completa de equipe e filiais.
           </p>
         </div>
 
-        {/* 6 Features Grid */}
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+        {/* 9 Features Grid (3x3 balanced on desktop) */}
+        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-7">
           {features.map((feat) => {
             const Icon = feat.icon;
             return (
@@ -157,11 +184,15 @@ export const FeatureShowcase: React.FC = () => {
                 className="glass-card rounded-3xl p-7 border border-slate-800/80 flex flex-col justify-between group hover:border-cyan-500/40 relative overflow-hidden"
               >
                 {/* Background Corner Glow */}
-                <div className={`absolute top-0 right-0 w-32 h-32 ${feat.bgGlow} rounded-bl-full pointer-events-none group-hover:scale-125 transition-transform duration-500`}></div>
+                <div
+                  className={`absolute top-0 right-0 w-32 h-32 ${feat.bgGlow} rounded-bl-full pointer-events-none group-hover:scale-125 transition-transform duration-500`}
+                ></div>
 
                 <div>
                   <div className="flex items-center justify-between mb-6">
-                    <div className={`w-12 h-12 rounded-2xl bg-slate-900 border ${feat.borderColor} flex items-center justify-center ${feat.iconColor} shadow-md`}>
+                    <div
+                      className={`w-12 h-12 rounded-2xl bg-slate-900 border ${feat.borderColor} flex items-center justify-center ${feat.iconColor} shadow-md`}
+                    >
                       <Icon className="w-6 h-6 group-hover:scale-110 transition-transform" />
                     </div>
                     <span className="text-[10px] font-mono uppercase bg-slate-900/90 text-slate-400 px-3 py-1 rounded-full border border-slate-800">
@@ -195,24 +226,25 @@ export const FeatureShowcase: React.FC = () => {
         <div className="mt-14 p-6 rounded-2xl glass-panel border border-cyan-500/20 flex flex-col sm:flex-row items-center justify-between gap-6 text-center sm:text-left">
           <div className="space-y-1">
             <h4 className="text-base font-bold text-white font-heading">
-              Precisa de uma funcionalidade específica para a sua rede?
+              Tem uma rede com Matriz e várias filiais ou precisa de uma demonstração guiada?
             </h4>
             <p className="text-xs text-slate-400">
-              Personalizamos regras de negócio, tabelas especiais de convênio e fluxos multiloja.
+              Configuramos metas por loja, visão consolidada da rede, convênios e toda a operação da sua equipe.
             </p>
           </div>
 
           <a
-            href={getWhatsAppLink('Olá! Gostaria de tirar dúvidas técnicas sobre as funcionalidades do FarmaFlow.')}
+            href={getWhatsAppLink(
+              'Olá! Gostaria de tirar dúvidas sobre os recursos do FarmaFlow para minha farmácia ou rede.'
+            )}
             target="_blank"
             rel="noopener noreferrer"
             className="px-6 py-3 rounded-xl bg-slate-900 hover:bg-slate-800 text-cyan-300 hover:text-white font-semibold text-xs font-mono border border-cyan-500/40 hover:border-cyan-400 flex items-center gap-2 transition-all whitespace-nowrap"
           >
-            <span>Consultar Suporte Técnico</span>
+            <span>Falar com Especialista</span>
             <ArrowRight className="w-3.5 h-3.5" />
           </a>
         </div>
-
       </div>
     </section>
   );

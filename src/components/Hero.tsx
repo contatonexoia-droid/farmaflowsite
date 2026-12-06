@@ -63,12 +63,18 @@ export const Hero: React.FC = () => {
 
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10 text-center">
         
-        {/* Animated Pill Badge */}
-        <div className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-slate-900/90 border border-emerald-500/30 text-xs sm:text-sm font-mono text-emerald-300 mb-8 backdrop-blur-md shadow-lg shadow-emerald-500/10 hover:border-emerald-400/50 transition-colors">
-          <span className="h-2 w-2 rounded-full bg-emerald-400 animate-ping"></span>
-          <span className="font-semibold tracking-wide uppercase">O Próximo Passo da Sua Farmácia</span>
-          <span className="hidden sm:inline-block w-1.5 h-1.5 rounded-full bg-cyan-400"></span>
-          <span className="text-slate-400 hidden sm:inline-block">Vendas pelo WhatsApp</span>
+        {/* Discreet Launch Badge + Positioning */}
+        <div className="flex flex-col items-center gap-3 mb-8">
+          <a
+            href="#central-e-redes"
+            className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-cyan-950/60 border border-cyan-500/35 text-[11px] sm:text-xs font-mono text-cyan-200 backdrop-blur-md shadow-lg shadow-cyan-500/10 hover:border-cyan-400/70 hover:bg-cyan-950/80 transition-all"
+          >
+            <span className="h-2 w-2 rounded-full bg-emerald-400 animate-ping shrink-0"></span>
+            <span className="font-semibold tracking-wide">
+              Novo: Indicadores do Chat, CSAT Automático, Alertas de SLA e Visão de Redes
+            </span>
+            <ArrowRight className="w-3.5 h-3.5 text-cyan-400 shrink-0 hidden sm:inline-block" />
+          </a>
         </div>
 
         {/* Main Title */}
@@ -81,7 +87,7 @@ export const Hero: React.FC = () => {
 
         {/* Subtitle */}
         <p className="text-base sm:text-xl text-slate-300 max-w-3xl mx-auto mb-10 leading-relaxed font-normal">
-          Transforme perguntas repetidas em pedidos organizados. Dê ao cliente liberdade para escolher e à sua equipe tempo para atender melhor.
+          O FarmaFlow une <strong className="text-white font-semibold">Catálogo Digital</strong>, <strong className="text-white font-semibold">Central de Atendimento no WhatsApp com IA e Equipe</strong>, <strong className="text-white font-semibold">Indicadores Gerenciais com Pesquisa CSAT</strong> e <strong className="text-white font-semibold">Gestão Multi-Loja (Matriz e Filiais)</strong> em uma única plataforma feita para drogarias.
         </p>
 
         {/* CTAs */}
@@ -111,22 +117,26 @@ export const Hero: React.FC = () => {
         </div>
 
         {/* Hero Trust Points */}
-        <div className="flex flex-wrap items-center justify-center gap-4 sm:gap-7 mb-12 text-xs sm:text-sm text-slate-300 font-medium">
+        <div className="flex flex-wrap items-center justify-center gap-4 sm:gap-6 mb-12 text-xs sm:text-sm text-slate-300 font-medium">
           <div className="flex items-center gap-2">
             <CheckCircle2 className="w-4 h-4 text-emerald-400 shrink-0" />
             <span>Catálogo com a sua marca</span>
           </div>
           <div className="flex items-center gap-2">
             <CheckCircle2 className="w-4 h-4 text-emerald-400 shrink-0" />
-            <span>Pedidos organizados no WhatsApp</span>
+            <span>Central de Chat Anti-Colisão</span>
           </div>
           <div className="flex items-center gap-2">
             <CheckCircle2 className="w-4 h-4 text-emerald-400 shrink-0" />
-            <span>Estoque e preços sincronizados</span>
+            <span>Indicadores, SLA &amp; CSAT</span>
           </div>
           <div className="flex items-center gap-2">
             <CheckCircle2 className="w-4 h-4 text-emerald-400 shrink-0" />
-            <span>Módulo de receitas SNGPC</span>
+            <span>Gestão de Redes (Matriz e Filiais)</span>
+          </div>
+          <div className="flex items-center gap-2">
+            <CheckCircle2 className="w-4 h-4 text-emerald-400 shrink-0" />
+            <span>Validação de receitas SNGPC</span>
           </div>
         </div>
 
@@ -678,19 +688,19 @@ export const Hero: React.FC = () => {
           </div>
         </div>
 
-        {/* Hero Footer Strip from Attachment */}
+        {/* Hero Footer Strip */}
         <div className="mt-14 pt-6 border-t border-slate-800/80 flex flex-col md:flex-row items-center justify-between gap-4 text-xs text-slate-400 font-mono">
           <span className="text-emerald-400 font-bold uppercase tracking-wider text-center md:text-left">
-            FEITO PARA A ROTINA REAL DAS DROGARIAS
+            FEITO PARA A ROTINA REAL DE DROGARIAS E REDES
           </span>
-          <div className="flex flex-wrap items-center justify-center gap-3 sm:gap-6 text-slate-300">
+          <div className="flex flex-wrap items-center justify-center gap-3 sm:gap-5 text-slate-300">
             <span>Catálogo digital</span>
             <span className="text-emerald-400">✦</span>
-            <span>Carrinho de compras</span>
+            <span>Chat Anti-Colisão</span>
             <span className="text-emerald-400">✦</span>
-            <span>Estoque integrado</span>
+            <span>Indicadores &amp; CSAT</span>
             <span className="text-emerald-400">✦</span>
-            <span>Inteligência de vendas</span>
+            <span>Gestão Matriz &amp; Filiais</span>
           </div>
         </div>
 

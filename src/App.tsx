@@ -2,6 +2,7 @@ import React from 'react';
 import { Header } from './components/Header';
 import { Hero } from './components/Hero';
 import { StoryChaosVsControl } from './components/StoryChaosVsControl';
+import { ChatAndNetworkShowcase } from './components/ChatAndNetworkShowcase';
 import { HowItWorks } from './components/HowItWorks';
 import { PrescriptionModule } from './components/PrescriptionModule';
 import { FeatureShowcase } from './components/FeatureShowcase';
@@ -32,16 +33,19 @@ export function App() {
         {/* 1. Hero with Interactive Product Simulator */}
         <Hero />
 
-        {/* 2. Storytelling: Dores Reais do Balcão, Transição & Comparativo Detalhado */}
+        {/* 2. Novidades: Central Anti-Colisão, Alertas SLA/Abandono, Indicadores + CSAT e Portal Master para Redes */}
+        <ChatAndNetworkShowcase />
+
+        {/* 3. Storytelling: Dores Reais do Balcão, Transição & Comparativo Detalhado */}
         <StoryChaosVsControl />
 
-        {/* 3. Como Funciona: 3 Passos Simples para o Cliente e a Farmácia */}
+        {/* 4. Como Funciona: 3 Passos Simples para o Cliente e a Farmácia */}
         <HowItWorks />
 
-        {/* 4. Módulo de Receitas para Medicamentos Controlados & SNGPC */}
+        {/* 5. Módulo de Receitas para Medicamentos Controlados & SNGPC */}
         <PrescriptionModule />
 
-        {/* 4. Ecossistema Completo de Funcionalidades */}
+        {/* 6. Ecossistema Completo de Funcionalidades */}
         <FeatureShowcase />
 
         {/* 5. Calculadora Interativa de Retorno sobre Investimento */}
