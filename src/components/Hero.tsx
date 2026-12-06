@@ -79,10 +79,10 @@ export const Hero: React.FC = () => {
         </p>
 
         {/* CTAs */}
-        <div className="flex flex-col sm:flex-row items-center justify-center gap-4 mb-10">
+        <div className="flex flex-col sm:flex-row items-center justify-center gap-4 mb-6">
           <a
             id="hero-primary-whatsapp-btn"
-            href={getWhatsAppLink('Olá! Quero conhecer o FarmaFlow e organizar as vendas no WhatsApp da minha farmácia.')}
+            href={getWhatsAppLink('Olá! Quero conhecer o FarmaFlow e aproveitar a oferta de todos os recursos por R$ 197,00/mês até 31/12/2026.')}
             target="_blank"
             rel="noopener noreferrer"
             className="w-full sm:w-auto relative group overflow-hidden rounded-full p-px font-bold text-base sm:text-lg transition-all duration-300 shadow-2xl shadow-emerald-500/25 hover:shadow-emerald-500/40 hover:scale-105"
@@ -101,6 +101,21 @@ export const Hero: React.FC = () => {
           >
             <Sparkles className="w-4 h-4 text-cyan-400" />
             <span>Veja na Prática ↓</span>
+          </a>
+        </div>
+
+        {/* Limited-Time Promo Offer Callout (until 31/12/2026) */}
+        <div className="mb-10 flex justify-center">
+          <a
+            href="#planos"
+            className="inline-flex flex-wrap items-center justify-center gap-2 px-4 py-2 rounded-2xl bg-amber-950/50 border border-amber-400/45 text-xs sm:text-sm text-amber-200 hover:border-amber-300 hover:bg-amber-950/70 transition-all shadow-lg shadow-amber-950/30"
+          >
+            <Flame className="w-4 h-4 text-amber-400 shrink-0" />
+            <span>
+              <strong className="text-white">Oferta até 31/12/2026:</strong> Todos os recursos liberados por apenas{' '}
+              <strong className="text-emerald-300 font-mono">R$ 197,00/mês</strong> — somente para quem assinar até 31/12/2026
+            </span>
+            <ArrowRight className="w-3.5 h-3.5 text-amber-300 shrink-0" />
           </a>
         </div>
 

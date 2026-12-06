@@ -144,24 +144,26 @@ export const pricingPlans: PricingPlan[] = [
   },
   {
     id: 'premium',
-    name: 'Plano Premium',
-    badge: 'COM CHAT & AGENTE DE IA',
-    highlightTag: 'Inteligência Artificial',
+    name: 'Plano Premium Completo',
+    badge: 'OFERTA ATÉ 31/12/2026',
+    highlightTag: 'Todos os Recursos',
     isAiPlan: true,
-    price: 297,
+    originalPrice: 297,
+    price: 197,
+    promoDeadline: 'Exclusivo para quem assinar até 31/12/2026',
     period: '/mês',
-    description: 'Potência máxima com Chat inteligente 24/7 e Agente de IA para atendimento automático e conversão.',
+    description: 'Todos os recursos do FarmaFlow liberados — Catálogo, Central Anti-Colisão com IA 24/7, CSAT, SLA, Receitas e Gestão.',
     features: [
-      'Acesso completo ao Chat com IA 24/7',
-      'Agente de IA Especialista em Farmácia & Balcão',
-      'Atendimento e dúvidas de posologia automático',
-      'Recomendações e Cross-sell inteligente no WhatsApp',
-      'Todas as funcionalidades dos planos inclusas',
-      'Suporte prioritário VIP de implantação'
+      'Todos os recursos da plataforma liberados',
+      'Central de Chat Anti-Colisão + Agente de IA 24/7',
+      'Alertas de SLA, Recuperação e Pesquisa CSAT (1 a 5)',
+      'Validação de Receitas SNGPC e Gestor de Entregas',
+      'Push Gratuito, Radar de Recompra e Gerador de Artes',
+      'Valor promocional exclusivo até 31/12/2026'
     ],
-    billingNote: 'Acesso completo ao Chat e Agente de IA',
-    ctaText: 'Quero o Plano Premium com IA',
-    whatsappMessage: 'Olá Evandro! Quero contratar o Plano Premium do FarmaFlow por R$ 297/mês com Chat e Agente de IA.'
+    billingNote: 'Somente para assinaturas até 31/12/2026',
+    ctaText: 'Garantir Todos os Recursos por R$ 197',
+    whatsappMessage: 'Olá Evandro! Quero aproveitar a oferta até 31/12/2026 com todos os recursos do FarmaFlow por apenas R$ 197,00/mês.'
   }
 ];
 
@@ -299,7 +301,7 @@ export const faqItems: FaqItem[] = [
     id: 'faq-7',
     category: 'Planos',
     question: 'Preciso pagar comissão ou porcentagem sobre as vendas da farmácia como no iFood?',
-    answer: 'Não! Diferente de marketplaces e aplicativos de entrega que cobram até 27% de taxa, o FarmaFlow trabalha com assinatura mensal fixa (a partir de R$ 159/mês no plano anual) e cobra 0% de comissão sobre os pedidos. Todo o lucro das vendas pelo catálogo e WhatsApp é 100% da sua farmácia.'
+    answer: 'Não! Diferente de marketplaces e aplicativos de entrega que cobram até 27% de taxa, o FarmaFlow trabalha com assinatura mensal fixa e cobra 0% de comissão sobre os pedidos. Além disso, quem assinar até o dia 31/12/2026 garante a oferta especial com TODOS os recursos liberados (incluindo Central de Chat com IA 24/7, CSAT, Alertas de SLA, Receitas SNGPC e muito mais) por apenas R$ 197,00/mês.'
   },
   {
     id: 'faq-gov-1',

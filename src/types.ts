@@ -11,6 +11,8 @@ export interface PricingPlan {
   popular?: boolean;
   isAiPlan?: boolean;
   price: number;
+  originalPrice?: number;
+  promoDeadline?: string;
   period: string;
   billingNote?: string;
   description: string;
