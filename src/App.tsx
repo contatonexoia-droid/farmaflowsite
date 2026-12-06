@@ -4,6 +4,7 @@ import { Hero } from './components/Hero';
 import { StoryChaosVsControl } from './components/StoryChaosVsControl';
 import { ChatAndNetworkShowcase } from './components/ChatAndNetworkShowcase';
 import { HowItWorks } from './components/HowItWorks';
+import TelasReais from './components/TelasReais';
 import { PrescriptionModule } from './components/PrescriptionModule';
 import { FeatureShowcase } from './components/FeatureShowcase';
 import { InteractiveRoiCalculator } from './components/InteractiveRoiCalculator';
@@ -41,6 +42,9 @@ export function App() {
 
         {/* 4. Como Funciona: 3 Passos Simples para o Cliente e a Farmácia */}
         <HowItWorks />
+
+        {/* 4.5 Telas Reais do FarmaFlow em Uso */}
+        <TelasReais />
 
         {/* 5. Módulo de Receitas para Medicamentos Controlados & SNGPC */}
         <PrescriptionModule />
